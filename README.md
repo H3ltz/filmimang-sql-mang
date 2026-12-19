@@ -39,5 +39,3 @@ Esimene commit sisaldab ainult `AGENTS.md`-i. Iga sisuline etapp lisatakse erald
 ## Läbimängimise ekraanipildid
 
 Lisa `screenshots/` kataloogi pildid algusest, vahepealsest ülesandest (nähtav ülesanne, kirjutatud SQL ja tagasiside) ning lõpust. Lisa pildi kõrvale lühike selgitus ja number mängimise järjekorras.
-
-Täpsed `AGENTS.md`-i reeglid tuleb siduda õppeülesande „Numbri äraarvamismängu edasiarendamine ja GitHubi töövoo seadistamine“ punktiga 2, kui ülesande tekst on kättesaadav.

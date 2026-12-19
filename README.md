@@ -9,6 +9,8 @@ Koidu filmifestivali esilinastuse eel kaob filmi ainus originaalrull. Mängija u
 
 Ava toimik, loe ülesande eesmärki, kirjuta ise SQL ja käivita see nupust või klahvidega Ctrl/⌘ + Enter. Skeem kirjeldab tabeleid, veerge ja seoseid. Päringu teksti ei võrrelda näidisvastusega: mäng kontrollib tulemusi või andmebaasi tegelikku seisu. SQL-i veateade kuvatakse mängus. **Taasta algseis** loob uue mänguandmebaasi. Mängija päringud ei lahku brauserist.
 
+SQL-redaktor pakub süntaksi ja kursori asukoha järgi märksõnu, tabeleid ning veerge. Näiteks `SE` päringu alguses pakub `SELECT`-it ja `FR` valitud veeru järel pakub `FROM`-i. Liigu valikus nooltega ning sisesta soovitus Tab-i või Enter-iga.
+
 ## SQL-i võimaluste kaart
 
 | # | SQL | Kasutus mänguülesandes |

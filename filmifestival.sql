@@ -33,6 +33,15 @@ CREATE TABLE fuel_ledger (
 CREATE TABLE action_plan (
   id INTEGER PRIMARY KEY, action TEXT NOT NULL, target TEXT NOT NULL
 );
+CREATE TABLE plan_events (
+  id INTEGER PRIMARY KEY, operation TEXT NOT NULL, target TEXT NOT NULL
+);
+CREATE TRIGGER record_false_clue_delete
+AFTER DELETE ON action_plan
+WHEN OLD.target = 'Valevihje: laoruum'
+BEGIN
+  INSERT INTO plan_events(operation, target) VALUES ('DELETE', OLD.target);
+END;
 
 INSERT INTO films VALUES
  (1,'Varjude linn',2026,'noir',92),(2,'Viimane rong',2024,'thriller',105),

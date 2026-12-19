@@ -46,7 +46,7 @@ END;
 INSERT INTO films VALUES
  (1,'Varjude linn',2026,'noir',92),(2,'Viimane rong',2024,'thriller',105),
  (3,'Kuu taga',2025,'ulme',98),(4,'Soolane tuul',2023,'draama',111),
- (5,'Klaasist meri',2026,'noir',87);
+ (5,'Klaasist meri',2026,'noir',87),(6,'Lõputu lõige',2025,'draama',85);
 INSERT INTO people VALUES
  (1,'Nora Vaher','festivali juht','korraldus'),(2,'Karl Kask','projektorist','tehnika'),
  (3,'Sander Lepp','turvatöötaja','turve'),(4,'Mia Saar','monteerija','järeltöötlus'),
@@ -63,8 +63,8 @@ INSERT INTO access_log VALUES
  (7,2,'projektoriruum','2026-11-18 19:47:00'),(8,1,'Suur saal','2026-11-18 19:52:00'),
  (9,6,'helipult','2026-11-18 19:54:00');
 INSERT INTO camera_clues VALUES
- (1,'filmikogu','2026-11-18 19:37:00','monteerija','Märgil oli ametinimetus monteerija; originaalrulli montaaž on pooleli.'),
- (2,'laoruum','2026-11-18 19:40:00','turvatöötaja','Valehäire: inimene viis vaid statiivi.');
+ (1,'filmikogu','2026-11-18 19:37:00','monteerija','Märgil oli ametinimetus monteerija; filmi montaaž on pooleli.'),
+ (2,'laoruum','2026-11-18 19:40:00','turvatöötaja','Valehäire: inimene viis vaid statiivi, mitte originaalrulli.');
 INSERT INTO tasks VALUES
  (1,2,'Kontrolli projektori valguskaart','2026-11-18 19:10:00',1),
  (2,4,'Kontrolli montaažiruumi varuvõtit','2026-11-18 19:28:00',1),

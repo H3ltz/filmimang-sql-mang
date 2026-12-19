@@ -1,54 +1,43 @@
 # Viimane kaader
 
 **Mängi:** https://filmimang.helenh.dev/  
-**Andmebaas:** SQLite 3, käitab sql.js WebAssembly sinu brauseris.
+**Andmebaas:** SQLite 3 sql.js WebAssembly kaudu, mängija brauseris.
 
-## Lugu
+## Lugu ja juhend
 
-Koidu filmifestivali esilinastuse eel kaob filmi ainus originaalrull. Mängija on festivali uus uurija. Ta uurib kataloogi, ligipääsulogisid, kaameratõendeid ja töötajate ülesandeid, teeb piiratud taastamisplaani ning muudab andmebaasis festivali toiminguid. Edukas uurimine toob filmi publikuni.
+Koidu filmifestivali esilinastuse eel kaob filmi ainus originaalrull. Mängija uurib kataloogi, ligipääsulogisid, kaameratõendeid ja töötajate ülesandeid. Seejärel kavandab piiratud kütusega otsingu ning muudab andmebaasis festivali toiminguid.
 
-## Mängujuhend
-
-1. Ava toimik ja loe iga ülesande eesmärki ning skeemi.
-2. Kirjuta ise SQL-päring. `Ctrl`/`⌘` + `Enter` käivitab selle.
-3. Uuri andmeid vabalt. Nõutud tabelite, veergude ja seoste kirjeldus on mängus.
-4. Ülesanne kontrollib päringu tulemust või andmebaasi tegelikku muudatust; päringu teksti ei võrrelda näidisvastusega.
-5. Kasuta vihjeid vajadusel, etapi õnnestumisel ava järgmine tõend.
-6. Algseisu taastamiseks vali **Alusta uuesti**.
-
-Mängija brauseris loodud andmebaasi ei saadeta serverisse. Mäng toetab SELECT-päringuid ja mängu jaoks vajalikke `INSERT`, `UPDATE` ning `DELETE` muudatusi.
+Ava toimik, loe ülesande eesmärki, kirjuta ise SQL ja käivita see nupust või klahvidega Ctrl/⌘ + Enter. Skeem kirjeldab tabeleid, veerge ja seoseid. Päringu teksti ei võrrelda näidisvastusega: mäng kontrollib tulemusi või andmebaasi tegelikku seisu. SQL-i veateade kuvatakse mängus. **Taasta algseis** loob uue mänguandmebaasi. Mängija päringud ei lahku brauserist.
 
 ## SQL-i võimaluste kaart
 
-| # | Võimalus | Kasutus mängus |
+| # | SQL | Kasutus mänguülesandes |
 |---|---|---|
-| 1 | SELECT | Tõendite veergude valimine igas uurimisülesandes |
-| 2 | FROM | Tõendite tabeli valimine |
-| 3 | DISTINCT | Kordumatute ruumide ja ametite leidmine |
-| 4 | WHERE | Kuupäeva, žanri, asukoha ja staatuse järgi filtreerimine |
-| 5 | Võrdlused | Aastate, skooride ja ajavahemike piiritlemine |
-| 6 | AND | Aja ja ukse samaaegne sobitamine |
-| 7 | OR | Mitme ukse või kahtlusaluse võrdlemine |
-| 8 | IN | Võimalike ruumide loendi kontrollimine |
-| 9 | LIKE | Märkmetest rulli või montaaži vihje leidmine |
-| 10 | ORDER BY | Logide ja kandidaatide järjestamine |
-| 11 | LIMIT | Kolme kiireima taastamisvõimaluse valimine |
-| 12 | INNER JOIN | Inimeste, kaartide, tõendite ja filmide ühendamine |
-| 13 | COUNT | Ligipääsude ja tööülesannete loendamine |
-| 14 | SUM | Taastamisplaani kütusekulu arvutamine |
-| 15 | GROUP BY | Külastuste ja ülesannete kokkuvõtted |
-| 16 | INSERT | Mängija lisab valitud taastamistegevuse tegevusplaani |
-| 17 | UPDATE | Mängija muudab esilinastuse oleku päästetuks |
-| 18 | DELETE | Mängija eemaldab tegevusplaanist kasutatud valevihje |
+| 1 | SELECT | Tõendite veergude valimine |
+| 2 | FROM | Andmete allika valimine |
+| 3 | DISTINCT | Kordumatute žanrite leidmine |
+| 4 | WHERE | Filmide, logide ja ülesannete filtreerimine |
+| 5 | Võrdlused | Aasta, kestuse ja kütuse piirid |
+| 6 | AND | Aasta, žanri ja kestuse samaaegne sobitamine |
+| 7 | OR | Kaameramärkmetest kahe vihjeotsingu tegemine |
+| 8 | IN | Mitme ukse logide leidmine |
+| 9 | LIKE | Montaaži/rulli mainivate märkmete otsing |
+| 10 | ORDER BY | Filmide, logide ja marsruutide järjestus |
+| 11 | LIMIT | Kolme odavaima sihtkoha valik |
+| 12 | INNER JOIN | Inimeste, kaartide ja ülesannete ühendamine |
+| 13 | COUNT | Külastuste ja lõpetatud tööde loendamine |
+| 14 | SUM | Otsinguplaani kütusekulu arvutamine |
+| 15 | GROUP BY | Külastuste ja tööde kokkuvõte |
+| 16 | INSERT | Otsingute lisamine tegevusplaani ja kütusearvestusse |
+| 17 | UPDATE | Seansi päästmine ja ettevalmistuse lõpetamine |
+| 18 | DELETE | Tõendatud valevihje eemaldamine tegevusplaanist |
 
-## Käivitamine
+## Arendus ja käivitamine
 
-Ava `index.html` staatilise veebiserveriga. `filmifestival.sql` peab asuma samas kataloogis. SQL-mootor laetakse sql.js CDN-ist.
+Esimene commit sisaldab ainult `AGENTS.md`-i. Iga sisuline etapp lisatakse eraldi commit'ina. Ava `index.html` staatilise veebiserveriga; `filmifestival.sql` peab asuma samas kataloogis. sql.js laaditakse CDN-ist.
 
-## Läbimängimise tõendid
+## Läbimängimise ekraanipildid
 
-Lisa `screenshots/` kataloogi alguse, SQL-i ja tagasisidega edenemise ning lõpetamise pildid. Iga pildi juurde lisa lühike eestikeelne selgitus ja number mängimise järjekorras.
+Lisa `screenshots/` kataloogi pildid algusest, vahepealsest ülesandest (nähtav ülesanne, kirjutatud SQL ja tagasiside) ning lõpust. Lisa pildi kõrvale lühike selgitus ja number mängimise järjekorras.
 
-## Ajalugu ja reeglid
-
-Järgi projekti `AGENTS.md`-i. Esimene commit sisaldab ainult seda faili; iga sisuline etapp lisatakse eraldi commit'ina.
+Täpsed `AGENTS.md`-i reeglid tuleb siduda õppeülesande „Numbri äraarvamismängu edasiarendamine ja GitHubi töövoo seadistamine“ punktiga 2, kui ülesande tekst on kättesaadav.

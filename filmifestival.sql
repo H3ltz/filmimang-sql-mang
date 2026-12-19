@@ -54,7 +54,7 @@ INSERT INTO access_log VALUES
  (7,2,'projektoriruum','2026-11-18 19:47:00'),(8,1,'Suur saal','2026-11-18 19:52:00'),
  (9,6,'helipult','2026-11-18 19:54:00');
 INSERT INTO camera_clues VALUES
- (1,'filmikogu','2026-11-18 19:37:00','monteerija','Märgil oli ametinimetus monteerija.'),
+ (1,'filmikogu','2026-11-18 19:37:00','monteerija','Märgil oli ametinimetus monteerija; originaalrulli montaaž on pooleli.'),
  (2,'laoruum','2026-11-18 19:40:00','turvatöötaja','Valehäire: inimene viis vaid statiivi.');
 INSERT INTO tasks VALUES
  (1,2,'Kontrolli projektori valguskaart','2026-11-18 19:10:00',1),

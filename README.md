@@ -40,4 +40,4 @@ Esimene commit sisaldab ainult `AGENTS.md`-i. Iga sisuline etapp lisatakse erald
 
 ## Läbimängimise ekraanipildid
 
-Lisa `screenshots/` kataloogi pildid algusest, vahepealsest ülesandest (nähtav ülesanne, kirjutatud SQL ja tagasiside) ning lõpust. Lisa pildi kõrvale lühike selgitus ja number mängimise järjekorras.
+Mängu alguse, vahepealse ülesande ja lõpu pildid koos selgitustega on kaustas [`screenshots/`](screenshots/README.md).
